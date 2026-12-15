@@ -6,18 +6,18 @@
 
 ## 第 2 课 · 电化学与电池前沿
 
-[六个研究课题](projects/README.md) · [下载课堂包 ZIP](https://raw.githubusercontent.com/AI4B-UESTC/AI4B-2026/main/downloads/AI4B_L02_class_v3.zip) · [本地与远程使用指南](guides/workspace.md)
+[六个研究课题](projects/README.md) · [下载课堂包 ZIP](https://raw.githubusercontent.com/AI4B-UESTC/AI4B-2026/main/downloads/AI4B_L02_class_v4.zip) · [本地与远程使用指南](guides/workspace.md)
 
 打开 TRAE CN 中的空课程文件夹，将下面一段发给有联网、文件操作权限的智能体。逐条检查命令后再允许执行。下载无需登录 GitHub。
 
 ```text
-请在当前课程目录内下载 https://raw.githubusercontent.com/AI4B-UESTC/AI4B-2026/main/downloads/AI4B_L02_class_v3.zip
-核对 SHA-256 为 40dfbf40c4a05e20dc5ff293960b3557ae0f6cd4338a6116597f2de4637a864b 。校验失败就停止。解压到新的空文件夹，不覆盖已有作业，不运行下载包中的程序。阅读 ai4b_yourname 下的 AGENTS.md 和 00_tasks/02_topics.md，列出六个研究问题。等我选题后，再读 00_tasks/research/ 中对应的任务书，先问我对这个现象的解释，再追问怎样区分不同解释。
+请在当前课程目录内下载 https://raw.githubusercontent.com/AI4B-UESTC/AI4B-2026/main/downloads/AI4B_L02_class_v4.zip
+核对 SHA-256 为 766e1d997a2ae34f6c37b8a8a0d5464ccb7cbfe92e1e575b1bc195f240d53dc2 。校验失败就停止。解压到新的空文件夹，不覆盖已有作业，不运行下载包中的程序。阅读 ai4b_yourname 下的 AGENTS.md 和 00_tasks/02_topics.md，列出六个研究问题。每题用一句话解释想研究什么，不开展课题。
 ```
 
-如果网络无法下载，用老师发的同名 ZIP。解压后打开 ai4b_yourname，读 [课堂体验卡](workspace/00_tasks/02_topics.md)，再选一份研究任务书。已有第一课工作区的同学请单独解压，保留自己的学习记录。
+如果网络无法下载，用老师发的同名 ZIP。解压后打开 ai4b_yourname，读 [微课题简介](workspace/00_tasks/02_topics.md)，看看自己对哪个方向感兴趣。已有第一课工作区的同学请单独解压，保留自己的学习记录。
 
-课堂包内含课程规则、六份研究任务书、个人记录模板和 [Kim 等论文](https://doi.org/10.1021/jacsau.5c01628) 的英文摘要节选。节选按 [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) 非商业分享，署名及来源见材料末尾。
+课堂包内含课程规则、六个课题简介、个人记录模板和 [Kim 等论文](https://doi.org/10.1021/jacsau.5c01628) 的英文摘要节选。节选按 [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) 非商业分享，署名及来源见材料末尾。
 
 ## 课程安排
 
