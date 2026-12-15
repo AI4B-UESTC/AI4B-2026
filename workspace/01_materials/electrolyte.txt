@@ -1,0 +1,7 @@
+第 2 课阅读材料（中文教学摘述，非原文）
+Kim 等，Generative Electrolyte Solvent and Formulation Discovery，JACS Au 2026，6，2288–2302。
+原文摘要 https://doi.org/10.1021/jacsau.5c01628
+
+研究者开发的 ElectrolyteGPT 可以根据目标性质提出溶剂和电解液配方。作者还合成了模型提出的溶剂、配制了电解液，并在无负极锂金属电池中考察循环表现。
+
+请在论文摘要中查找 generate、synthesize、fabricate 和 long-term cycling，核对各自动作及其主语。只读到这份摘述时，请勿将其当作英文原句。课堂提供的英文节选可用于离线核对。
