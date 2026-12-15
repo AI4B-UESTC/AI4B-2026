@@ -1,7 +1,12 @@
-第 2 课阅读材料（中文教学摘述，非原文）
-Kim 等，Generative Electrolyte Solvent and Formulation Discovery，JACS Au 2026，6，2288–2302。
-原文摘要 https://doi.org/10.1021/jacsau.5c01628
+Generative Electrolyte Solvent and Formulation Discovery
+Kim et al., JACS Au 2026, 6, 2288-2302. Abstract excerpt, p. 2288 (PDF p. 1).
+https://doi.org/10.1021/jacsau.5c01628
 
-研究者开发的 ElectrolyteGPT 可以根据目标性质提出溶剂和电解液配方。作者还合成了模型提出的溶剂、配制了电解液，并在无负极锂金属电池中考察循环表现。
+In this work, we develop a transformer-based generative AI model − ElectrolyteGPT − capable of generating solvents and electrolyte formulations to satisfy a wide range of desired property requirements. First, we curate an electrolyte-relevant database and develop a new line notation for formulations. Then, we show that ElectrolyteGPT can generate solvents and formulations conditioned on a wide range of important electrolyte properties such as ionic conductivity, oxidative stability, Coulombic efficiency, viscosity, and more. Finally, we experimentally synthesize the generated solvents and fabricate the electrolyte formulations and show that they can meet the desired property requirements and enable long-term cycling in energy-dense anode-free lithium metal batteries.
 
-请在论文摘要中查找 generate、synthesize、fabricate 和 long-term cycling，核对各自动作及其主语。只读到这份摘述时，请勿将其当作英文原句。课堂提供的英文节选可用于离线核对。
+Source and license for the unmodified abstract excerpt above (line breaks normalized).
+Jaemin Kim, Ke-Hsin Wang, Ritesh Kumar, Peiyuan Ma, and Chibueze V. Amanchukwu.
+© 2026 The Authors. Published by American Chemical Society.
+CC BY-NC-ND 4.0. Noncommercial classroom use. No endorsement implied.
+https://creativecommons.org/licenses/by-nc-nd/4.0/
+https://doi.org/10.1021/jacsau.5c01628

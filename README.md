@@ -4,14 +4,20 @@
 
 给手机换一块同样重的电池，怎样让它多用半天？我们从电化学原理出发，用智能体读论文、做模拟、分析数据，再用证据检验自己的猜想。
 
-## 第 2 课从这里开始
+## 第 2 课 · 电化学与电池前沿
 
-1. [浏览六个微课题](projects/README.md)，挑两个感兴趣的方向。
-2. [下载实践包](https://github.com/AI4B-UESTC/AI4B-2026/releases/download/l02-v1/AI4B_L02_public.zip)，解压后打开 ai4b_yourname 文件夹。已有课堂包的同学直接使用原包，无需覆盖。
-3. 按 [12 分钟体验卡](workspace/00_tasks/02_topics.md) 做一道题，把结果留在自己的工作区。课前无须注册 GitHub。
-4. 连接遇到困难请看 [工作区指南](guides/workspace.md)。本地也能完成本次任务。
+[六个研究课题](projects/README.md) · [下载课堂包 ZIP](https://raw.githubusercontent.com/AI4B-UESTC/AI4B-2026/main/downloads/AI4B_L02_class_v2.zip) · [本地与远程使用指南](guides/workspace.md)
 
-公开包提供中文教学摘述和原文入口。英语原句核对请使用课堂节选或论文摘要。
+打开 TRAE CN 中的空课程文件夹，将下面一段发给有联网、文件操作权限的智能体。逐条检查命令后再允许执行。下载无需登录 GitHub。
+
+```text
+请在当前课程目录内下载 https://raw.githubusercontent.com/AI4B-UESTC/AI4B-2026/main/downloads/AI4B_L02_class_v2.zip
+核对 SHA-256 为 c2d10edaa50026ec2862f07391d51de8fb93ccae5c2d552835aced19c6a2764b 。校验失败就停止。解压到新的空文件夹，不覆盖已有作业，不运行下载包中的程序。阅读 ai4b_yourname 下的 AGENTS.md 和 00_tasks/02_topics.md，列出六个研究问题。等我选题后，再读 00_tasks/research/ 中对应的任务书，问我一个能帮助设计对照的问题。
+```
+
+如果网络无法下载，用老师发的同名 ZIP。解压后打开 ai4b_yourname，读 [课堂体验卡](workspace/00_tasks/02_topics.md)，再选一份研究任务书。已有第一课工作区的同学请单独解压，保留自己的学习记录。
+
+课堂包内含课程规则、六份研究任务书、个人记录模板和 [Kim 等论文](https://doi.org/10.1021/jacsau.5c01628) 的英文摘要节选。节选按 [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) 非商业分享，署名及来源见材料末尾。
 
 ## 课程安排
 
@@ -26,4 +32,4 @@
 | 07 | 微课题实践 | 完成一组对照 |
 | 08 | 成果交流 | 解释结果和局限 |
 
-第 3 次课后自由组队，每组 1–3 人。寒假可自愿探索。所有微课题共用一个由教师管理的私有协作仓库，加入方式在组队后说明。公开仓库不收作业、个人资料和账号信息。
+第 3 次课后自由组队，每组 1–3 人。寒假可自愿探索。课程资料与六个微课题统一在本仓库维护。个人兴趣卡、未公开数据和账号信息请留在本地。
