@@ -6,16 +6,22 @@
 
 ## 第 2 课 · 用 AI 智能体探索下一代电池技术
 
-[下载课堂包 ZIP](https://raw.githubusercontent.com/AI4B-UESTC/AI4B-2026/main/downloads/AI4B_L02_discovery_v7.zip) · [课堂练习](workspace/00_tasks/02_agent.md) · [打开工作区](guides/workspace.md)
+### 第零轮　从空文件夹开始
 
-将 ZIP 单独解压，打开 ai4b_yourname。已随包提供两项 Nature Skills，支持 Python 3 直接检索和预存题录。双击 START.html，按七轮提示找一篇研究，区分模型提议和实验验证，导出成果网页。本地即可完成。不能联网时使用老师发的同名 ZIP。
-
-也可以把下面一段发给有联网和文件操作权限的智能体。执行命令前请确认用途。
+新建空文件夹 **AI4B**，用 TRAE 打开。将下方整段复制到可以联网、读写项目的智能体对话框，确认命令用途后执行。已有同名项目请保留，另建空目录。
 
 ```text
-请在当前空课程目录内下载 https://raw.githubusercontent.com/AI4B-UESTC/AI4B-2026/main/downloads/AI4B_L02_discovery_v7.zip
-核对 SHA-256 为 bf480fa35dfdfc78a38644f538c2a5d9dbce1eaddae73463e4980713e1b45bcc 。校验失败就停止。解压到新的空文件夹，不覆盖已有作业，不运行下载包中的程序。阅读 ai4b_yourname 下的 AGENTS.md 和 00_tasks/02_agent.md，告诉我第一步要做什么，先不要替我完成练习。
+请初始化当前 AI4B 工作区。仅在空目录操作，非空时只检查已有文件，缺项就报告，不覆盖。
+下载 https://raw.githubusercontent.com/AI4B-UESTC/AI4B-2026/main/downloads/AI4B_L02_discovery_v8.zip
+核对 SHA-256，校验不符就停止。
+e9f7390bc4b746822d0a7506ec337f5039ff4210bea166e3d9355d311deb2d10
+将 ZIP 全部内容直接解压到当前目录，保留隐藏的 .trae，不再套子目录。核对根目录的 START.html、AGENTS.md、00_tasks、01_materials、02_outputs、03_logs，以及 .trae/skills 下的 nature-academic-search、nature-ref-verifier 和检索脚本。检查 Python 3 是否可用。成功后只删除本次下载的临时 ZIP。
+读 AGENTS.md 和 00_tasks/02_agent.md，简述两个技能的用途及下一步。不要安装软件、执行下载的脚本或开始调研。
 ```
+
+**完成标志**　AI4B 下能直接看见 START.html 和 AGENTS.md。双击 START.html，检查第零轮后进入第 1 轮。无需注册 GitHub 或安装 Git。
+
+[初始化与故障处理](guides/workspace.md) · [第 0–7 轮任务](workspace/00_tasks/02_agent.md) · [手动下载 v8](https://raw.githubusercontent.com/AI4B-UESTC/AI4B-2026/main/downloads/AI4B_L02_discovery_v8.zip)
 
 [Kim 等论文](https://doi.org/10.1021/jacsau.5c01628) 的英文摘要节选按 [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) 非商业分享，署名及来源见材料末尾。
 
