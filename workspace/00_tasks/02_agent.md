@@ -24,15 +24,15 @@
 只读 AGENTS.md，摘出两条会改变本次调研结论的规则。说明它们如何约束数字和实验结论。限 60 字，不改文件。
 ```
 
-对照文件确认。教师展示两个 SKILL.md 和 MCP 工具列表，未配置的同学直接用老师的候选。
+教师打开 .trae/skills 中两个 SKILL.md，找到检索脚本。没有 Python 时使用包内的检索样本。
 
 ## 4　检索一次，留下至多三篇（第 55–59 分钟）
 
 ```text
-按 AGENTS.md 使用 nature-academic-search，通过 academic-search MCP 只调用一次 search_papers。query 用上一轮确认的英文检索词（默认 machine learning generative electrolyte formulation lithium batteries），sources=["crossref"]，rows=8。筛选 2025-12-17 至 2026-12-16 首次正式在线发表的原创研究，优先 AI 提出候选且有实物验证。只列最多 3 行，每行给题名、在线日期、DOI、AI 作用和待查项。未确认的信息标待查，保留错误提示，允许零命中。停下来等我选。
+使用项目内 nature-academic-search 的独立脚本。直接用可用的 Python 3 执行 .trae/skills/nature-academic-search/scripts/academic_search.py "generative electrolyte solvent formulation discovery" --date-from 2025-12-17 --date-to 2026-12-16 --limit 8 --compact。只查一次 OpenAlex，列出最多三篇候选的题名、年份和 DOI。只凭题名不判断实验。无法执行或超时就读 01_materials/results.txt，标明使用预存结果。
 ```
 
-看实际工具调用。圈定一篇，记下 DOI。超过 60 秒、服务未接入或只有题名时，直接打开 01_materials/backup.md。
+自选方向只替换引号内关键词。检查是否返回结果。超过 60 秒就使用预存样本，选一篇后打开 DOI。
 
 ## 5　把一篇研究拆成五句话（第 59–63 分钟）
 
@@ -45,7 +45,7 @@
 ## 6　核对一个关键判断（第 63–68 分钟）
 
 ```text
-用 nature-ref-verifier 仅核查所选 DOI 及其题名、作者、期刊和年份。限一条文献，不做批量检索。再看实际可读的摘要或图注，判断它能否支持“所有候选都由 AI 独立提出并经过实验验证”。输出题录核查结果、一个证据位置和一句更准确的改写。查不到请标未核实，不要修改文献库。
+用项目内 nature-ref-verifier 直接向 https://api.crossref.org/works/ 加上所选 DOI 发起一次只读查询。核对题名、作者、期刊和在线日期。再根据手头摘要或图注，判断“所有候选都由 AI 独立提出并经过实验验证”是否成立。只给核查结果、证据位置和一句改写。网络失败就标未在线核实，继续读本地证据。
 ```
 
 看 DOI 指向，再指出原文哪一句支持结论。离线时手动对照材料，注明未在线核查。

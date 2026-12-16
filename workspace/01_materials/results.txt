@@ -1,0 +1,18 @@
+预存题录 · OpenAlex · 2026-12-16 · 只用于筛选，不代表已确认有实验。
+检索词 generative electrolyte solvent formulation discovery
+
+[2026] Generative Electrolyte Solvent and Formulation Discovery | Jaemin Kim, Ke-Hsin Wang, Ritesh Kumar et al. | JACS Au | DOI:10.1021/jacsau.5c01628
+
+[2026] Using electrolyte solvent embeddings to guide battery electrolyte discovery | Ritesh Kumar, Ke-Hsin Wang, Chibueze V. Amanchukwu | Molecular Systems Design & Engineering | DOI:10.1039/d5me00188a
+
+[2026] A unified predictive and generative solution for liquid electrolyte formulation | Zhenze Yang, Yifan Wu, Xu Han et al. | Nature Machine Intelligence | DOI:10.1038/s42256-025-01173-w
+
+[2026] Accelerating Electrolyte Discovery Using Generative Models and Molecular Dynamics Simulations | Varisara Deerattrakul, Salatan Duangdangchote, Adisak Boonchun et al. | ACS Omega | DOI:10.1021/acsomega.6c01811
+
+[2026] TC-GEM: A Temperature-Concentration Conditioned Generative Model for Electrolyte Formulation Design | Zhang, Boxuan, Qi, Shuwen, Shi, Jiahui et al. | arXiv | DOI:10.48550/arxiv.2612.08840
+
+[2026] Generative AI-Driven Discovery of Next-Generation Electrolytes for Alkali Metal Batteries | Rafiuzzaman Pritom, Md Mahbubul Islam | Journal of Chemical Information and Modeling | DOI:10.1021/acs.jcim.6c00135
+
+[2026] Unlocking the Chemical Space for Rechargeable Batteries with a Generative Solvent Design System | Zhan-Yun Zhang, Rocío Mercado, Thanh Trung Le et al. | ACS Nano | DOI:10.1021/acsnano.6c06255
+
+[2026] Generative discovery of chemical reaction networks | Han, Yunhong, Ren, Gaopeng, Liu, Yan et al. | arXiv | DOI:10.48550/arxiv.2610.38236
