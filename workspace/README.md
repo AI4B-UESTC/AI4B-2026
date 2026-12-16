@@ -1,7 +1,7 @@
-# 用 AI 智能体探索下一代电池技术
+# AI4B 课堂工作区
 
-这里是 AI4B 工作区。已经看到这个文件就不用再次下载。请在 TRAE 中打开包含 START.html 的目录，双击 START.html，从第零轮核对目录，再开始第一轮。
+本目录是智能体下载的资料。请回到微信群发来的 **AI4B.html** 继续练习，不用在这里找网页。若原文件丢失，可[重新下载入口](https://github.com/AI4B-UESTC/AI4B-2026/releases/download/l02-v9/AI4B.html)。
 
-[第 0–7 轮任务](00_tasks/02_agent.md) · [课堂规则](AGENTS.md) · [预存题录](01_materials/results.txt) · [备用案例](01_materials/backup.md)
+[任务卡](00_tasks/02_agent.md) · [项目规则](AGENTS.md) · [检索样本](01_materials/results.txt) · [备用案例](01_materials/backup.md)
 
-网页不自动保存，离开前请导出 research.html。
+保留已有作品。用浏览器导出 research.html 后，可以存入 02_outputs。

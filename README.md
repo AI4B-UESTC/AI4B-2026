@@ -6,22 +6,13 @@
 
 ## 第 2 课 · 用 AI 智能体探索下一代电池技术
 
-### 第零轮　从空文件夹开始
+**[下载唯一的课堂入口 AI4B.html](https://github.com/AI4B-UESTC/AI4B-2026/releases/download/l02-v9/AI4B.html)**　微信群收到同名文件的同学直接打开即可。
 
-新建空文件夹 **AI4B**，用 TRAE 打开。将下方整段复制到可以联网、读写项目的智能体对话框，确认命令用途后执行。已有同名项目请保留，另建空目录。
+1. 将 AI4B.html 保存到电脑，用 Edge 或 Chrome 打开，保留这个页面。
+2. 另建空文件夹 AI4B，用 TRAE 打开。点击网页中的「复制初始化提示词」，粘贴到智能体对话中。
+3. 确认工作区出现 AGENTS.md 和 00_tasks。回到原网页完成第 1–7 轮，点「制作成果页」并导出 research.html。
 
-```text
-请初始化当前 AI4B 工作区。仅在空目录操作，非空时只检查已有文件，缺项就报告，不覆盖。
-下载 https://raw.githubusercontent.com/AI4B-UESTC/AI4B-2026/main/downloads/AI4B_L02_discovery_v8.zip
-核对 SHA-256，校验不符就停止。
-e9f7390bc4b746822d0a7506ec337f5039ff4210bea166e3d9355d311deb2d10
-将 ZIP 全部内容直接解压到当前目录，保留隐藏的 .trae，不再套子目录。核对根目录的 START.html、AGENTS.md、00_tasks、01_materials、02_outputs、03_logs，以及 .trae/skills 下的 nature-academic-search、nature-ref-verifier 和检索脚本。检查 Python 3 是否可用。成功后只删除本次下载的临时 ZIP。
-读 AGENTS.md 和 00_tasks/02_agent.md，简述两个技能的用途及下一步。不要安装软件、执行下载的脚本或开始调研。
-```
-
-**完成标志**　AI4B 下能直接看见 START.html 和 AGENTS.md。双击 START.html，检查第零轮后进入第 1 轮。无需注册 GitHub 或安装 Git。
-
-[初始化与故障处理](guides/workspace.md) · [第 0–7 轮任务](workspace/00_tasks/02_agent.md) · [手动下载 v8](https://raw.githubusercontent.com/AI4B-UESTC/AI4B-2026/main/downloads/AI4B_L02_discovery_v8.zip)
+[初始化与故障处理](guides/workspace.md) · [课堂任务卡](workspace/00_tasks/02_agent.md) · [教师备课说明](lectures/02.md)
 
 [Kim 等论文](https://doi.org/10.1021/jacsau.5c01628) 的英文摘要节选按 [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) 非商业分享，署名及来源见材料末尾。
 

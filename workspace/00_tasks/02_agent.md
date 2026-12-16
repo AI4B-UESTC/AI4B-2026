@@ -1,16 +1,14 @@
 # 用 AI 智能体探索下一代电池技术
 
-找一篇近一年发表的原创研究，讲清 AI 提出了什么、人做了什么、哪条证据支持你的判断。开始前打开 START.html。前 10 分钟跟随示范，第 55 分钟开始 20 分钟挑战。按步骤分别发送，已有结果直接使用。
-
 ## 0　初始化工作区（第 45–48 分钟）
 
-新建空文件夹 AI4B，用 TRAE 打开，发送群里的第零轮提示词。也可从[课程首页](https://github.com/AI4B-UESTC/AI4B-2026)复制。已经看见本文件的同学只做以下检查，跳过重复下载。
+本任务卡在智能体下载的工作区里。课堂入口是微信群的 AI4B.html，请始终保留浏览器里的那一页。已有本文件就无需重复下载。
 
 ```text
-只检查当前项目。确认根目录有 START.html、AGENTS.md、00_tasks、01_materials、02_outputs、03_logs，.trae/skills 下有 nature-academic-search 和 nature-ref-verifier 的 SKILL.md 以及检索脚本。检查可用的 Python 3，说明两项技能各做什么。只报检查结果，不修改文件，不开始调研。
+只检查当前项目。确认 AGENTS.md、00_tasks、01_materials、02_outputs、03_logs，以及 .trae/skills 下两项技能的 SKILL.md 和检索脚本。能否找到 Python 3？只说明缺项和下一步，不修改文件。
 ```
 
-双击根目录 START.html，继续第一轮。没有 Python 也可使用 01_materials/results.txt 的预存题录。
+检查完成后，回到浏览器点「下一轮」。没有 Python 时用预存题录。
 
 ## 1　先听一个回答（第 48–49 分钟）
 
@@ -34,7 +32,7 @@
 只读 AGENTS.md，摘出两条会改变本次调研结论的规则。说明它们如何约束数字和实验结论。限 60 字，不改文件。
 ```
 
-教师打开 .trae/skills 中两个 SKILL.md，找到检索脚本。没有 Python 时使用包内的检索样本。
+在 TRAE 的文件树里打开 AGENTS.md 对照原文。需要时展开 .trae/skills，查看两个 SKILL.md。
 
 ## 4　检索一次，留下至多三篇（第 55–59 分钟）
 
@@ -42,7 +40,7 @@
 使用项目内 nature-academic-search 的独立脚本。直接用可用的 Python 3 执行 .trae/skills/nature-academic-search/scripts/academic_search.py "generative electrolyte solvent formulation discovery" --date-from 2025-12-17 --date-to 2026-12-16 --limit 8 --compact。只查一次 OpenAlex，列出最多三篇候选的题名、年份和 DOI。只凭题名不判断实验。无法执行或超时就读 01_materials/results.txt，标明使用预存结果。
 ```
 
-自选方向只替换引号内关键词。检查是否返回结果。超过 60 秒就使用预存样本，选一篇后打开 DOI。
+自选方向请先改写引号内的检索词。60 秒无响应时使用工作区 01_materials/results.txt。若工作区尚未就绪，点击「离线案例」。
 
 ## 5　把一篇研究拆成五句话（第 59–63 分钟）
 
@@ -50,7 +48,7 @@
 只分析我选中的一篇，使用我提供的摘要或原文。若用备用案例，读 01_materials/electrolyte.txt 和 01_materials/backup.md。各用一句话写研究难点、输入数据、AI 输出、真实实验、仍待确认的问题。每句不超过 35 字，附原文短语或图号。区分作者实测与模型预测，证据不够就写待查。
 ```
 
-把模型输出和实际实验写进网页。若实际研究不是备用案例，明确给出所选 DOI 和可读原文，删去备用指令。
+自选论文时粘贴题名、DOI 和可用摘要。使用离线案例时，粘贴页内材料并注明证据来自课堂摘记。
 
 ## 6　核对一个关键判断（第 63–68 分钟）
 
@@ -66,6 +64,4 @@
 根据已经核对的材料，给我一页研究展示的文字。按问题、数据、AI 输出、实验验证、证据位置、尚待回答各写一句，末尾附题名和 DOI。共 180 字以内，省略代码，不新增搜索或数据。
 ```
 
-把短句填入 START.html，点击“导出成果网页”。同桌打开网页复核。73–75 分钟用 30 秒介绍 AI 做了什么、谁验证了什么。
-
-网页由本地模板生成。提前完成的同学可以将已核查的文字交给智能体，要求用原生 HTML 和内嵌 SVG 画出“输入 → AI 提案 → 实验 → 证据”的流程，另存到 02_outputs/research.html，不联网、不覆盖已有文件。
+点击「制作成果页」，填入核对过的短句，导出 research.html。请同桌复核，再用 30 秒介绍 AI 做了什么、谁验证了什么。
