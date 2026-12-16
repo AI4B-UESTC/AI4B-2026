@@ -4,32 +4,32 @@
 
 给手机换一块同样重的电池，怎样让它多用半天？我们从电化学原理出发，用智能体读论文、做模拟、分析数据，再用证据检验自己的猜想。
 
-## 第 2 课 · 电化学与电池前沿
+## 第 2 课 · 电化学与电池基础、智能体实践
 
-[六个研究课题](projects/README.md) · [下载课堂包 ZIP](https://raw.githubusercontent.com/AI4B-UESTC/AI4B-2026/main/downloads/AI4B_L02_class_v4.zip) · [本地与远程使用指南](guides/workspace.md)
+[下载课堂包 ZIP](https://raw.githubusercontent.com/AI4B-UESTC/AI4B-2026/main/downloads/AI4B_L02_agent_v5.zip) · [课堂练习](workspace/00_tasks/02_agent.md) · [打开工作区](guides/workspace.md)
 
-打开 TRAE CN 中的空课程文件夹，将下面一段发给有联网、文件操作权限的智能体。逐条检查命令后再允许执行。下载无需登录 GitHub。
+将 ZIP 单独解压，打开 ai4b_yourname。用同一段摘要比较两次提问，再用阅读 Skill 检查另一个问题。本地即可完成。不能联网时使用老师发的同名 ZIP。
+
+也可以把下面一段发给有联网和文件操作权限的智能体。执行命令前请确认用途。
 
 ```text
-请在当前课程目录内下载 https://raw.githubusercontent.com/AI4B-UESTC/AI4B-2026/main/downloads/AI4B_L02_class_v4.zip
-核对 SHA-256 为 766e1d997a2ae34f6c37b8a8a0d5464ccb7cbfe92e1e575b1bc195f240d53dc2 。校验失败就停止。解压到新的空文件夹，不覆盖已有作业，不运行下载包中的程序。阅读 ai4b_yourname 下的 AGENTS.md 和 00_tasks/02_topics.md，列出六个研究问题。每题用一句话解释想研究什么，不开展课题。
+请在当前空课程目录内下载 https://raw.githubusercontent.com/AI4B-UESTC/AI4B-2026/main/downloads/AI4B_L02_agent_v5.zip
+核对 SHA-256 为 f79cbc189044714594b5de646770377d3a2acddbf06b45ef41dee5ba7827a4c7 。校验失败就停止。解压到新的空文件夹，不覆盖已有作业，不运行下载包中的程序。阅读 ai4b_yourname 下的 AGENTS.md 和 00_tasks/02_agent.md，告诉我第一步要做什么，先不要替我完成练习。
 ```
 
-如果网络无法下载，用老师发的同名 ZIP。解压后打开 ai4b_yourname，读 [微课题简介](workspace/00_tasks/02_topics.md)，看看自己对哪个方向感兴趣。已有第一课工作区的同学请单独解压，保留自己的学习记录。
-
-课堂包内含课程规则、六个课题简介、个人记录模板和 [Kim 等论文](https://doi.org/10.1021/jacsau.5c01628) 的英文摘要节选。节选按 [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) 非商业分享，署名及来源见材料末尾。
+[Kim 等论文](https://doi.org/10.1021/jacsau.5c01628) 的英文摘要节选按 [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) 非商业分享，署名及来源见材料末尾。
 
 ## 课程安排
 
 | 课次 | 主题 | 你将尝试 |
 |---|---|---|
 | [01](lectures/01.md) | AI4S 与电池研究 | 区分模型预测与实验验证 |
-| [02](lectures/02.md) | 电化学与电池基础 | 从电池原理提出问题，体验微课题 |
-| 03 | AI 基础与 Vibe Coding | 开发复习工具，学习版本管理 |
+| [02](lectures/02.md) | 电化学与电池基础 | 提示词、Skill 和 MCP 练习 |
+| 03 | AI 基础与 Vibe Coding | 开发复习工具，了解[六个微课题](projects/README.md) |
 | 04 | 材料模拟 | 比较离子运动轨迹 |
 | 05 | 电池数据 | 检验寿命预测 |
 | 06 | AI4S 前沿与论文精读 | 核对原图，修订研究方案 |
 | 07 | 微课题实践 | 完成一组对照 |
 | 08 | 成果交流 | 解释结果和局限 |
 
-第 3 次课后自由组队，每组 1–3 人。寒假可自愿探索。课程资料与六个微课题统一在本仓库维护。个人兴趣卡、未公开数据和账号信息请留在本地。
+第 3 次课后自由组队，每组 1–3 人。寒假可自愿探索。课程资料与六个微课题统一在本仓库维护。个人学习记录、未公开数据和账号信息请留在本地。
