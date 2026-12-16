@@ -1,14 +1,5 @@
 # 打开课程工作区
 
-将第 2 课 ZIP 解压到新文件夹，保留旧记录。在 TRAE CN 中打开 ai4b_yourname，找到智能体面板。
+将 v6 ZIP 解压到新目录，用 TRAE CN 打开 ai4b_yourname，用浏览器打开 START.html。项目规则见 AGENTS.md。请保留已有记录，工具无法读文件时粘贴所需文本。页面不会自动保存，离开前导出 research.html。
 
-> 先读 AGENTS.md 和 00_tasks/02_agent.md，告诉我第一步要做什么，暂时不要改文件。
-
-不能读文件时，直接复制任务、Skill 正文和摘要到对话中。本地即可完成，无需安装 MCP 服务。
-
-## 已开通远程开发环境的同学
-
-
-按学校计算中心指引连接网络并进入个人容器，使用指定的 SSH 入口。打开个人课程目录，检查远程状态和文件位置。登录账号和远程工作区是两回事，未连通可先用本地。第 2 课不用装模拟软件或提交计算。用完后按中心要求停用闲置容器。
-
-执行命令前先理解作用，不分享密码、密钥、连接配置或含个人信息的截图。
+教师演示 [Nature Skills](https://github.com/Yuan1z0825/nature-skills) 的 nature-academic-search、nature-ref-verifier 和配套 academic-search MCP。ZIP 不包含第三方技能、服务或密钥。学生可跟随教师的检索结果或使用 [备用案例](../workspace/01_materials/backup.md)，无需在课堂安装工具。已开通超算的同学也可直接在本地完成，无需提交计算。
